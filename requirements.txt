@@ -1,0 +1,8 @@
+pandas
+numpy
+scipy
+scikit-surprise
+scikit-learn
+streamlit
+joblib
+tqdm

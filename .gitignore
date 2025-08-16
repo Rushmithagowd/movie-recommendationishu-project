@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints
+
+# Data / models
+data/*.zip
+data/*.npz
+data/*.pkl
+data/*.parquet
+data/*.csv
+data/ml-100k/
+
+# Streamlit
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
